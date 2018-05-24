@@ -14,7 +14,7 @@
 
 ### Recipe :
 
- [ ] Draw a schematic
- [ ] Design a DeskPCB?
- [ ] Develop the firmware
+ - [ ] Draw a schematic
+ - [ ] Design a DeskPCB?
+ - [ ] Develop the firmware
 
